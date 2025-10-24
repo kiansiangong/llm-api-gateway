@@ -17,7 +17,7 @@ graph TD
 
 ## Why This Gateway?
 
-**For Clients:** No code changes - existing OpenAI-compatible API calls work transparently.\n
+**For Clients:** No code changes - existing OpenAI-compatible API calls work transparently.
 
 **For Administrators:** Centralized control, cost visibility, and security governance.
 
