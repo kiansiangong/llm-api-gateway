@@ -1,0 +1,31 @@
+# Framework
+fastapi==0.118.0
+uvicorn==0.37.0
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Database
+psycopg2-binary==2.9.10
+sqlalchemy==2.0.36
+
+# Caching
+redis==6.4.0
+
+# HTTP client
+httpx==0.28.1
+
+# Async runtime
+uvloop==0.21.0
+
+# Authentication
+PyJWT==2.10.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+locust==2.41.5
+Faker==37.11.0
+
+# Utilities
+typer==0.12.5
+python-dotenv==1.0.1
